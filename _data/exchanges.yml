@@ -1,5 +1,25 @@
 - name: NestEx
   logo: /assets/img/pages/exchanges/nestex.png
-  url:  https://trade.nestex.one/spot/YERB_USDT
+  pair: YERB/USDT
+  url: https://trade.nestex.one/spot/YERB_USDT
   kyc: true
+  donates_to_project: false
+
+- name: Gatevia
+  logo: "https://www.google.com/s2/favicons?domain=gatevia.io&sz=128"
+  pair: YERB/DOGE
+  url: https://gatevia.io/exchange/YERB_DOGE
+  kyc: true
+  donates_to_project: false
+
+- name: SpotEX
+  logo: "https://www.google.com/s2/favicons?domain=spotex.trade&sz=128"
+  pair: YERB/USDT
+  url: https://spotex.trade/trade/YERB-USDT
+  donates_to_project: false
+
+- name: Filodex
+  logo: "https://www.google.com/s2/favicons?domain=filodex.xyz&sz=128"
+  pair: YERB/USDT
+  url: https://filodex.xyz/trade/YERB_USDT
   donates_to_project: false
