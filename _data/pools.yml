@@ -17,3 +17,7 @@
 - name: VEIN Pool
   url: https://veinpool.fr/coin/yerb?lang=en
   x: ''
+
+- name: HashHaven.eu
+  url: https://hashhaven.eu/
+  x: ''
