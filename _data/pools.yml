@@ -13,3 +13,7 @@
 - name: miningdutch
   url: https://www.mining-dutch.nl/pools/yerbas.php
   x: ''
+
+- name: HashHaven.eu
+  url: https://hashhaven.eu/
+  x: ''
